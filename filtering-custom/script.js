@@ -6,7 +6,6 @@ $(function() {
    
     $(this).addClass("current");
 
-
     $("#list li").each(function() {
 
       $(this).animate({ "opacity": 0 }, 300, function() {
